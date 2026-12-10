@@ -1,0 +1,12 @@
+{
+  "name": "gigproof",
+  "owner": { "name": "Sonua", "url": "https://sonua.io" },
+  "metadata": { "description": "Gigproof for Claude: chord charts and setlists for gigging musicians" },
+  "plugins": [
+    {
+      "name": "gigproof",
+      "source": "./",
+      "description": "Chord charts and setlists for gigging musicians: typeset in the conversation, change key, capo and Nashville numbers, open in the Gigproof app or a free web editor."
+    }
+  ]
+}
