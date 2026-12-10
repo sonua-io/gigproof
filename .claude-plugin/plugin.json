@@ -1,0 +1,11 @@
+{
+  "name": "gigproof",
+  "displayName": "Gigproof",
+  "version": "0.1.0",
+  "description": "Chord charts and setlists for gigging musicians: Claude writes the chart, Gigproof typesets it, lets you change key, capo and Nashville numbers, and opens it in the Gigproof iOS app or a free web editor for PDF export.",
+  "author": { "name": "Sonua", "url": "https://sonua.io" },
+  "homepage": "https://sonua.io/gigproof/help/#claude",
+  "repository": "https://github.com/sonua-io/gigproof",
+  "license": "MIT",
+  "keywords": ["chords", "chord chart", "chordpro", "setlist", "musician", "guitar", "nashville numbers", "transpose", "capo"]
+}
