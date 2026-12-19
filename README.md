@@ -23,16 +23,6 @@ From there, the free [ChordPro editor](https://sonua.io/chordpro-editor/) on son
 - No account, no sign-in, nothing stored.
 
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install gigproof --marketplace sonua-io/gigproof
-```
-
-In the Claude apps (claude.ai, desktop, mobile), add it from the directory, or add the connector alone as a custom connector with the URL `https://mcp.sonua.io/mcp`.
-
 ## What is in the plugin
 
 - **Connector** `gigproof` at `https://mcp.sonua.io/mcp` (MCP, Streamable HTTP) with two read-only tools, `chord_chart` and `setlist`. Both render as an interactive view (MCP App) in the conversation.
