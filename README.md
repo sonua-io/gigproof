@@ -2,7 +2,6 @@
 
 A Claude plugin and MCP connector for musicians who play live. Ask Claude for the chords of a song, a chart in another key, a capo position or a setlist for Saturday's gig. Claude writes the song in ChordPro, and Gigproof shows it as a clean, typeset chord chart right in the conversation, with buttons to transpose, set a capo and switch to Nashville numbers.
 
-![A chord chart typeset by Gigproof inside a Claude conversation](docs/chord-chart-in-claude.png)
 
 From there, the free [ChordPro editor](https://sonua.io/chordpro-editor/) on sonua.io opens the same song for editing, PDF export or copying into the [Gigproof app](https://sonua.io/gigproof/) for iPhone and iPad, and setlists open in the free [setlist maker](https://sonua.io/setlist-maker/).
 
@@ -23,7 +22,6 @@ From there, the free [ChordPro editor](https://sonua.io/chordpro-editor/) on son
 - **Edit and print**: open the chart in the free web editor and save a PDF, or take it into the Gigproof app.
 - No account, no sign-in, nothing stored.
 
-![A setlist with two sets shown by Gigproof in Claude](docs/setlist-in-claude.png)
 
 ## Install
 
@@ -41,7 +39,6 @@ In the Claude apps (claude.ai, desktop, mobile), add it from the directory, or a
 - **Skill** `chord-chart`: how Claude writes a chart in ChordPro and hands it to the connector.
 - **Skill** `setlist`: how Claude orders songs into sets and shows them.
 
-![The same chart in Nashville numbers](docs/nashville-numbers-in-claude.png)
 
 ## What it sends and stores
 
