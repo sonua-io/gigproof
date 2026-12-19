@@ -23,7 +23,7 @@ From there, the free [ChordPro editor](https://sonua.io/chordpro-editor/) on son
 
 ## Privacy
 
-Claude sends the song or setlist text to sonua.io, which turns it into a chart and sends it back. Nothing is stored. Details in the [privacy policy](https://sonua.io/datenschutz/#claude-connector).
+Claude sends the song or setlist text to sonua.io, which turns it into a chart and sends it back. Nothing is stored; only the name of the feature used is counted. Details in the [privacy policy](https://sonua.io/datenschutz/#claude-connector).
 
 ## Help
 
